@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python --version 2>/dev/null || python3 --version 2>/dev/null; pip --version 2>/dev/null || pip3 --version 2>/dev/null)",
+      "Bash(tail:*)",
+      "Bash(cd:*)",
+      "Bash(cd D:/project/chm && python chm2pdf.py \"C:/Program Files/WinRAR/WinRAR.chm\" \"D:/project/chm/test_output/WinRAR.pdf\" 2>&1)",
+      "Bash(mkdir -p D:/project/chm/test_output && cd D:/project/chm && python chm2pdf.py \"C:/Program Files/WinRAR/WinRAR.chm\" \"D:/project/chm/test_output/WinRAR.pdf\" 2>&1)",
+      "Bash(mkdir:*)",
+      "Bash(sleep 3:*)",
+      "Bash(ls:*)",
+      "Bash(python:*)",
+      "Bash(cd /d/project/chm && pip install PyMuPDF beautifulsoup4 2>&1 | tail -5)"
+    ]
+  }
+}
